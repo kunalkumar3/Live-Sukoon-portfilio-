@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukoon - AI-Powered Mental Health Platform | Project Portfolio</title>
+    <meta name="description" content="Sukoon is an AI-powered mental health platform providing 24/7 support with multi-language capabilities, RAG memory system, and evidence-based therapy.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/>
+                    </svg>
+                    <span class="logo-text">Sukoon</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#tech-stack">Tech Stack</a></li>
+                    <li><a href="#architecture">Architecture</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#contact" class="btn-primary">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Sukoon
+                    <span class="gradient-text">AI-Powered Mental Health Platform</span>
+                </h1>
+                <p class="hero-description">
+                    A comprehensive mental health platform combining AI, evidence-based therapy, 
+                    and data-driven insights to provide accessible 24/7 mental wellness support 
+                    in English, Roman Urdu, and Urdu.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Availability</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">40+</div>
+                        <div class="stat-label">Features</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">85%+</div>
+                        <div class="stat-label">AI Accuracy</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn-large btn-primary">Explore Features</a>
+                    <a href="#tech-stack" class="btn-large btn-secondary">View Tech Stack</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Project Overview</span>
+                <h2 class="section-title">Innovation in Mental Healthcare</h2>
+                <p class="section-description">
+                    First Pakistani platform supporting Roman Urdu and Urdu with RAG-based memory system
+                </p>
+            </div>
+            
+            <div class="overview-grid">
+                <div class="overview-card card-highlight">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Mission</h3>
+                    <p>Provide accessible, personalized mental wellness support to university students and young adults (18-30 years) in Pakistan through advanced AI and evidence-based therapeutic techniques.</p>
+                </div>
+                
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 15L8 18V6l4 3 4-3v12l-4-3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M4 6h3M17 6h3M12 2v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Key Innovation</h3>
+                    <ul class="feature-list">
+                        <li>Multi-language AI Therapy (English, Roman Urdu, Urdu)</li>
+                        <li>RAG-Based Memory System with vector embeddings</li>
+                        <li>Real-time Crisis Detection & Safety Protocols</li>
+                        <li>ML-powered Mood Prediction</li>
+                    </ul>
+                </div>
+                
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Target Audience</h3>
+                    <ul class="feature-list">
+                        <li><strong>Primary:</strong> University students (18-25 years)</li>
+                        <li><strong>Secondary:</strong> Young adults (26-30 years)</li>
+                        <li><strong>Geographic:</strong> Pakistan (expandable globally)</li>
+                    </ul>
+                </div>
+                
+                <div class="overview-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Privacy & Security</h3>
+                    <ul class="feature-list">
+                        <li>Anonymous conversations</li>
+                        <li>End-to-end encryption</li>
+                        <li>60+ RLS security policies</li>
+                        <li>GDPR-compliant data handling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Core Capabilities</span>
+                <h2 class="section-title">Comprehensive Mental Health Features</h2>
+                <p class="section-description">
+                    40+ features spanning AI therapy, journaling, lifestyle tracking, and crisis management
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>AI Conversational Therapy</h3>
+                            <span class="feature-badge">Core Feature</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        24/7 intelligent chatbot using Google Gemini 2.0 Flash Thinking with context-aware responses, emotion detection, and crisis keyword monitoring.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Multi-language support (English, Roman Urdu, Urdu)</li>
+                        <li>Voice input & text-to-speech output</li>
+                        <li>Real-time sentiment analysis (85-90% accuracy)</li>
+                        <li>Response time <2 seconds average></li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Gemini 2.0</span>
+                        <span class="tech-tag">RAG</span>
+                        <span class="tech-tag">NLP</span>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>RAG Memory System</h3>
+                            <span class="feature-badge">AI Powered</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Advanced long-term memory using vector embeddings for personalized, context-aware conversations that remember past interactions.
+                    </p>
+                    <ul class="feature-list">
+                        <li>768-dimensional vector embeddings</li>
+                        <li>Semantic search across conversations</li>
+                        <li>Top-5 relevant memories per query</li>
+                        <li>Memory retrieval <100ms</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">pgvector</span>
+                        <span class="tech-tag">Embeddings</span>
+                        <span class="tech-tag">Cosine Similarity</span>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Interactive Journal</h3>
+                            <span class="feature-badge">Privacy-First</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Private digital journal with mood tracking, custom tags, search capabilities, and export functionality.
+                    </p>
+                    <ul class="feature-list">
+                        <li>7 mood options with emoji indicators</li>
+                        <li>Custom tagging system</li>
+                        <li>Full-text search & filtering</li>
+                        <li>PDF/JSON export</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Encrypted</span>
+                        <span class="tech-tag">Full-text Search</span>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Lifestyle Tracking</h3>
+                            <span class="feature-badge">Data-Driven</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Comprehensive lifestyle monitoring with AI-powered correlation analysis and health app synchronization.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Sleep, exercise, social, screen time tracking</li>
+                        <li>Apple Health & Google Fit integration</li>
+                        <li>Statistical correlation analysis</li>
+                        <li>Personalized recommendations</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Health APIs</span>
+                        <span class="tech-tag">Statistics</span>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="18" y1="20" x2="18" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="12" y1="20" x2="12" y2="4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="6" y1="20" x2="6" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Progress Dashboard</h3>
+                            <span class="feature-badge">Gamified</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Track your mental health journey with streak tracking, mood trends, and achievement badges.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Activity streak calculation</li>
+                        <li>Mood & wellness averages</li>
+                        <li>Achievement badge system</li>
+                        <li>Motivational insights</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Analytics</span>
+                        <span class="tech-tag">Gamification</span>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>CBT & DBT Exercises</h3>
+                            <span class="feature-badge">Evidence-Based</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Evidence-based therapeutic exercises including cognitive behavioral therapy, dialectical behavior therapy, and mindfulness.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Thought challenging worksheets</li>
+                        <li>Emotion regulation modules</li>
+                        <li>Guided meditation sessions</li>
+                        <li>Breathing exercises with timers</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">CBT</span>
+                        <span class="tech-tag">DBT</span>
+                        <span class="tech-tag">Mindfulness</span>
+                    </div>
+                </div>
+
+                <!-- Feature 7 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <line x1="12" y1="8" x2="12" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="12" y1="16" x2="12.01" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Crisis Detection</h3>
+                            <span class="feature-badge">Safety Critical</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Real-time mental health crisis monitoring with automated keyword detection and escalation protocols.
+                    </p>
+                    <ul class="feature-list">
+                        <li>30+ crisis keywords monitored</li>
+                        <li>Severity classification (Low/Medium/High)</li>
+                        <li>Emergency resource directory</li>
+                        <li>Safety planning tools</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Real-time</span>
+                        <span class="tech-tag">ML Classification</span>
+                    </div>
+                </div>
+
+                <!-- Feature 8 -->
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Mood Prediction</h3>
+                            <span class="feature-badge">ML Powered</span>
+                        </div>
+                    </div>
+                    <p class="feature-description">
+                        Machine learning-powered mood forecasting based on lifestyle patterns and historical data.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Random Forest algorithm</li>
+                        <li>75-80% prediction accuracy</li>
+                        <li>7-day mood forecasts</li>
+                        <li>Pattern identification</li>
+                    </ul>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Random Forest</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Technology</span>
+                <h2 class="section-title">Modern Tech Stack</h2>
+                <p class="section-description">
+                    Built with cutting-edge technologies for performance, scalability, and security
+                </p>
+            </div>
+
+            <div class="tech-stack-grid">
+                <!-- Frontend -->
+                <div class="tech-category">
+                    <h3 class="tech-category-title">
+                        <svg class="tech-category-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="2 17 12 22 22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="2 12 12 17 22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Frontend
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-name">React</div>
+                            <div class="tech-item-version">19.2.1</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">TypeScript</div>
+                            <div class="tech-item-version">5.8.2</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Vite</div>
+                            <div class="tech-item-version">6.2.0</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Tailwind CSS</div>
+                            <div class="tech-item-version">4.0.0</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Lucide React</div>
+                            <div class="tech-item-version">Icons</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="tech-category">
+                    <h3 class="tech-category-title">
+                        <svg class="tech-category-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 1v6m0 6v6M23 12h-6m-6 0H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Backend & Database
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-name">Supabase</div>
+                            <div class="tech-item-version">Platform</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">PostgreSQL</div>
+                            <div class="tech-item-version">15+</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">pgvector</div>
+                            <div class="tech-item-version">Embeddings</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">WebSocket</div>
+                            <div class="tech-item-version">Real-time</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">JWT Auth</div>
+                            <div class="tech-item-version">Security</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI/ML -->
+                <div class="tech-category">
+                    <h3 class="tech-category-title">
+                        <svg class="tech-category-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="9" y="9" width="6" height="6" stroke="currentColor" stroke-width="2"/>
+                            <line x1="9" y1="1" x2="9" y2="4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="15" y1="1" x2="15" y2="4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="9" y1="20" x2="9" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="15" y1="20" x2="15" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        AI & Machine Learning
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-name">Google Gemini</div>
+                            <div class="tech-item-version">2.0 Flash</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Text Embedding</div>
+                            <div class="tech-item-version">004</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Hugging Face</div>
+                            <div class="tech-item-version">Sentiment</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Scikit-learn</div>
+                            <div class="tech-item-version">ML Models</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">RAG</div>
+                            <div class="tech-item-version">Architecture</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- APIs & Services -->
+                <div class="tech-category">
+                    <h3 class="tech-category-title">
+                        <svg class="tech-category-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12.55a11 11 0 0 1 14.08 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M1.42 9a16 16 0 0 1 21.16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8.53 16.11a6 6 0 0 1 6.95 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="20" r="1" fill="currentColor"/>
+                        </svg>
+                        APIs & Services
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-name">Web Speech API</div>
+                            <div class="tech-item-version">TTS</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Speech Recognition</div>
+                            <div class="tech-item-version">Voice</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Apple Health</div>
+                            <div class="tech-item-version">Integration</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Google Fit</div>
+                            <div class="tech-item-version">Integration</div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-name">Web Notifications</div>
+                            <div class="tech-item-version">API</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">System Design</span>
+                <h2 class="section-title">Architecture Overview</h2>
+                <p class="section-description">
+                    Scalable, secure, and performant system architecture
+                </p>
+            </div>
+
+            <div class="architecture-diagram">
+                <div class="arch-layer">
+                    <div class="arch-layer-title">Frontend Layer</div>
+                    <div class="arch-layer-content">
+                        <div class="arch-component">
+                            <div class="arch-component-title">React + TypeScript</div>
+                            <div class="arch-component-details">24 Pages • 15 Components • 12 Services</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="arch-arrow">↓</div>
+
+                <div class="arch-layer">
+                    <div class="arch-layer-title">Backend Layer</div>
+                    <div class="arch-layer-content">
+                        <div class="arch-component">
+                            <div class="arch-component-title">Supabase PostgreSQL</div>
+                            <div class="arch-component-details">40 Tables • 60+ RLS Policies • pgvector</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="arch-arrow">↓</div>
+
+                <div class="arch-layer">
+                    <div class="arch-layer-title">AI Layer</div>
+                    <div class="arch-layer-content">
+                        <div class="arch-component">
+                            <div class="arch-component-title">Google Gemini 2.0</div>
+                            <div class="arch-component-details">RAG Memory • Sentiment Analysis • Crisis Detection</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="architecture-stats">
+                <div class="arch-stat">
+                    <div class="arch-stat-icon">⚡</div>
+                    <div class="arch-stat-value">&lt;2s</div>
+                    <div class="arch-stat-label">AI Response Time</div>
+                </div>
+                <div class="arch-stat">
+                    <div class="arch-stat-icon">🔒</div>
+                    <div class="arch-stat-value">60+</div>
+                    <div class="arch-stat-label">Security Policies</div>
+                </div>
+                <div class="arch-stat">
+                    <div class="arch-stat-icon">📊</div>
+                    <div class="arch-stat-value">40</div>
+                    <div class="arch-stat-label">Database Tables</div>
+                </div>
+                <div class="arch-stat">
+                    <div class="arch-stat-icon">🧠</div>
+                    <div class="arch-stat-value">768</div>
+                    <div class="arch-stat-label">Vector Dimensions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Development Team</span>
+                <h2 class="section-title">Meet The Team</h2>
+                <p class="section-description">
+                    Final Year Project • Healthcare Technology
+                </p>
+            </div>
+
+            <div class="team-info">
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <svg class="team-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3>Academic Project</h3>
+                    </div>
+                    <div class="team-details">
+                        <p><strong>Project Type:</strong> Final Year Project (FYP)</p>
+                        <p><strong>Domain:</strong> Healthcare Technology / Mental Health</p>
+                        <p><strong>Development Period:</strong> 2025-2026</p>
+                        <p><strong>Status:</strong> <span class="status-badge">Production Ready</span></p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <svg class="team-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M4 22h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M10 14.66V22h4v-7.34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M18 2H6v7a6 6 0 0 0 12 0V2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3>Key Achievements</h3>
+                    </div>
+                    <ul class="achievement-list">
+                        <li>First Pakistani mental health platform with Roman Urdu support</li>
+                        <li>Advanced RAG-based memory system implementation</li>
+                        <li>Real-time crisis detection with 85%+ accuracy</li>
+                        <li>Comprehensive feature set (40+ features)</li>
+                        <li>Enterprise-grade security (60+ RLS policies)</li>
+                    </ul>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <svg class="team-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M10 22h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1.31.43 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3>Innovation Highlights</h3>
+                    </div>
+                    <ul class="achievement-list">
+                        <li>Multi-language AI therapy (English, Roman Urdu, Urdu)</li>
+                        <li>Vector database for long-term memory</li>
+                        <li>ML-powered mood prediction (75-80% accuracy)</li>
+                        <li>Evidence-based CBT/DBT exercise integration</li>
+                        <li>Health app synchronization (Apple Health, Google Fit)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Social Impact</span>
+                <h2 class="section-title">Making Mental Health Accessible</h2>
+                <p class="section-description">
+                    Addressing mental health challenges in Pakistani universities
+                </p>
+            </div>
+
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-number">60%</div>
+                    <div class="impact-label">of students report mental health concerns</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">24/7</div>
+                    <div class="impact-label">Free accessible support</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">100%</div>
+                    <div class="impact-label">Anonymous & private conversations</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">3</div>
+                    <div class="impact-label">Languages supported</div>
+                </div>
+            </div>
+
+            <div class="impact-description">
+                <p>
+                    Sukoon addresses the growing mental health crisis among Pakistani university students 
+                    by providing accessible, affordable, and culturally appropriate mental health support. 
+                    With support for Roman Urdu and Urdu, the platform breaks down language barriers and 
+                    makes mental health resources available to students who may not be comfortable seeking 
+                    help in English or through traditional channels.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Interested in Learning More?</h2>
+                <p class="section-description">
+                    Connect with us to discuss collaboration opportunities
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-card">
+                    <svg class="contact-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h3>Email</h3>
+                    <p>For project inquiries and collaboration</p>
+                    <a href="mailto:sukoon.project@example.com" class="contact-link">sukoon.project@example.com</a>
+                </div>
+
+                <div class="contact-card">
+                    <svg class="contact-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h3>LinkedIn</h3>
+                    <p>Connect professionally</p>
+                    <a href="#" class="contact-link">View Profile</a>
+                </div>
+
+                <div class="contact-card">
+                    <svg class="contact-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h3>GitHub</h3>
+                    <p>Explore the codebase</p>
+                    <a href="#" class="contact-link">View Repository</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/>
+                        </svg>
+                        <span class="logo-text">Sukoon س</span>
+                    </div>
+                    <p class="footer-tagline">
+                        AI-Powered Mental Health Platform
+                    </p>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2026 Sukoon Project. All rights reserved.</p>
+                    <p>Final Year Project • Healthcare Technology</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
